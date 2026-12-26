@@ -1,0 +1,4 @@
+interface:
+  display_name: "创意需求增强"
+  short_description: "从参考材料提取视觉与叙事要求，写出可执行的创作任务和验收标准"
+  default_prompt: "用 $creative-intelligence 把我的创意和参考图整理成制作要求及可验证的检查项。"
